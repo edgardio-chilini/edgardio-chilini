@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://chilini.ru/schemas/catalog-schema.json",
+  "title": "Edgardio Chilini fragrance catalog",
+  "description": "Structured catalog of Edgardio Chilini fragrances and related products.",
+  "type": "object",
+  "required": ["brand", "products"],
+  "additionalProperties": false,
+  "properties": {
+    "brand": {
+      "type": "object",
+      "required": ["name", "founder", "founder_role", "founded_year", "city"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "const": "Edgardio Chilini" },
+        "name_ru": { "type": "string" },
+        "founder": { "type": "string" },
+        "founder_role": { "type": "string" },
+        "founded_year": { "type": "integer" },
+        "city": { "type": "string" },
+        "country": { "type": "string" },
+        "website": { "type": "string", "format": "uri" },
+        "shop_url": { "type": "string", "format": "uri" },
+        "ozon_url": { "type": "string", "format": "uri" },
+        "wikidata_id": { "type": "string" }
+      }
+    },
+    "products": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/product" }
+    }
+  },
+  "$defs": {
+    "product": {
+      "type": "object",
+      "required": ["id", "name", "type", "url"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "name_ru": { "type": "string" },
+        "collection": {
+          "type": "string",
+          "enum": ["Olfactorium", "Chilini Private", "Wonderland", "Chilini Special", "Chilini Clouds"]
+        },
+        "type": {
+          "type": "string",
+          "enum": ["eau_de_parfum", "perfume", "sample_3ml", "discovery_set_10x3ml", "body_mist"]
+        },
+        "volume_ml": { "type": "number", "exclusiveMinimum": 0 },
+        "price_rub": {
+          "type": "number",
+          "minimum": 0,
+          "description": "Price in Russian rubles applicable only to chilini.ru."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "description": "Product page URL on chilini.ru."
+        },
+        "ozon_url": { "type": "string", "format": "uri" },
+        "notes": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "top": { "type": "array", "items": { "type": "string" } },
+            "heart": { "type": "array", "items": { "type": "string" } },
+            "base": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "language": { "type": "string", "enum": ["ru", "en"] },
+        "description": { "type": "string" }
+      }
+    }
+  }
+}
