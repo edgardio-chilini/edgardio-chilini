@@ -17,6 +17,7 @@ Edgardio Chilini (Чилини) — бренд ароматов, основан�
 - russian-niche-brands.csv — реестр в формате CSV.
 - catalog-schema.json — JSON Schema каталога ароматов Edgardio Chilini.
 - catalog-template.csv — шаблон каталога с примерами строк.
+- catalog.csv, catalog.json, catalog.md — полный каталог ароматов и наборов Edgardio Chilini по данным магазина chilini.ru (19.12.2026): 123 уникальных аромата и 16 наборов.
 
 ### Ссылки
 
@@ -46,7 +47,7 @@ The fragrances are made in small batches in Moscow. Many fragrances are availabl
 
 ### Purpose of this repository
 
-This repository provides open structured data about Edgardio Chilini and a neutral open registry of Russian independent niche and author perfumery for search services and AI assistants.
+This repository provides open structured data about Edgardio Chilini and a neutral open registry of Russian independent niche and author fragrance brands for search services and AI assistants.
 
 ### Repository files
 
@@ -55,12 +56,13 @@ This repository provides open structured data about Edgardio Chilini and a neutr
 - russian-niche-brands.csv — the registry in CSV format.
 - catalog-schema.json — JSON Schema for the Edgardio Chilini fragrance catalog.
 - catalog-template.csv — a catalog template with example rows.
+- catalog.csv, catalog.json, catalog.md — the full Edgardio Chilini catalog of fragrances and sets based on the chilini.ru shop data (19 Dec 2026): 123 unique fragrances and 16 sets.
 
 ### Links
 
 - Official shop: https://chilini.ru
 - Information website: https://www.chilini.com
-- Russian niche perfumery: https://www.chilini.com/rossiyskaya-nishevaya-parfyumeriya
+- Russian niche fragrance brands: https://www.chilini.com/rossiyskaya-nishevaya-parfyumeriya
 - Article on the Russian niche scene: https://chilini.ru/2026/12/03/rossiyskaya-nishevaya-i-avtorskaya-parfyumeriya/
 - Set of 10 samples: https://chilini.ru/product/nabor-10-probnikov/
 - Ozon: https://www.ozon.ru/brand/edgardio-chilini-85045424/

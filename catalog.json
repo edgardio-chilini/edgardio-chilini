@@ -1,0 +1,1295 @@
+{
+  "brand": {
+    "name": "Edgardio Chilini",
+    "name_ru": "Эдгардио Чилини",
+    "founder": "Сергей Каров / Sergii Karov",
+    "founder_role": "дизайнер ароматов / fragrance designer",
+    "founded_year": 2006,
+    "city": "Москва",
+    "website": "https://www.chilini.com",
+    "shop_url": "https://chilini.ru"
+  },
+  "source": "https://chilini.ru/wp-json/wc/store/v1/products (per_page=100, all 3 pages, 294 products)",
+  "generated": "2026-12-19",
+  "counts": {
+    "fragrances": 123,
+    "discovery_sets": 16
+  },
+  "fragrances": [
+    {
+      "name": "Adulter Измена",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-adulter/",
+      "short_description": "Зелёный чай. Ревень. Дубовый мох."
+    },
+    {
+      "name": "Ambra Kadabra Амбра Кадабра",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 1500,
+      "url": "https://chilini.ru/product/edgardio-chilini-ambra-kadabra/",
+      "short_description": "Кофе. Карамель. Амбра."
+    },
+    {
+      "name": "Apple Sorbet Яблочный сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-apple-sorbet/",
+      "short_description": "Яблоко. Франжипани. Гальбанум."
+    },
+    {
+      "name": "Aventure Авантюра",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-aventure/",
+      "short_description": "Апельсиновый ром. Дыня. Османтус."
+    },
+    {
+      "name": "Bergamot Sorbet Бергамотовый сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-bergamot-sorbet/",
+      "short_description": "Бергамот. Кардамон. Сандал."
+    },
+    {
+      "name": "Bukhara Бухара",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-bukhara/",
+      "short_description": "Чёрная смородина. Манго. Мёд."
+    },
+    {
+      "name": "Casta Diva Каста дива",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-casta-diva/",
+      "short_description": "Майоран. Пион. Пачули."
+    },
+    {
+      "name": "Cherry Sorbet Вишнёвый сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-cherry-sorbet/",
+      "short_description": "Вишнёвый мусс. Горький миндаль. Пралине."
+    },
+    {
+      "name": "Chestnut Sorbet Каштановый сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-chestnut-sorbet/",
+      "short_description": "Жареный каштан. Какао. Пралине."
+    },
+    {
+      "name": "Cinnamon Cocktail Коричный коктейль",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-cinnamon-cocktail/",
+      "short_description": "Цейлонская корица. Ирландский ликёр. Табак."
+    },
+    {
+      "name": "Degree Of Imagination Градус воображения",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-degree-of-imagination/",
+      "short_description": "Бергамот. Жасмин. Сандал."
+    },
+    {
+      "name": "Ego Baby Эго бэби",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-ego-baby/",
+      "short_description": "Печенье. Пралине. Сандал."
+    },
+    {
+      "name": "Enfant terrible Несносный ребёнок",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-enfant-terrible/",
+      "short_description": "Лимон. Персик. Ветивер."
+    },
+    {
+      "name": "Feijoa Sorbet",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 1500,
+      "url": "https://chilini.ru/product/edgardio-chilini-feijoa-sorbet/",
+      "short_description": "Фейхоа. Бергамот. Ваниль."
+    },
+    {
+      "name": "Flory Berry Флори Берри",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-flory-berry/",
+      "short_description": "Ягоды. Цветы. Мускус."
+    },
+    {
+      "name": "Ginger Spice Имбирь и специи",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-ginger-spice/",
+      "short_description": "Имбирь. Лимон. Перец."
+    },
+    {
+      "name": "Granola Sorbet Гранола сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-granola-sorbet/",
+      "short_description": "Инжир. Овсяное печенье. Малина."
+    },
+    {
+      "name": "Grape Sorbet",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-grape-sorbet/",
+      "short_description": "Мандарин. Виноград. Бобы тонка."
+    },
+    {
+      "name": "Grapefruit Sorbet Грейпфрутовый сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-grapefruit-sorbet/",
+      "short_description": "Грейпфрут. Кориандр. Кедр."
+    },
+    {
+      "name": "Green Fig Зелёный инжир",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-green-fig/",
+      "short_description": "Инжир. Древесина. Мускус."
+    },
+    {
+      "name": "How To Steal A Million Как украсть миллион",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-how-to-steal-a-million/",
+      "short_description": "Бергамот. Жасмин. Сандал."
+    },
+    {
+      "name": "Hype Hive Шумиха, Хайповый улей",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-hype-hive/",
+      "short_description": "Бергамот. Жасмин. Сандал."
+    },
+    {
+      "name": "Hypnose Douce Сладкий гипноз",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-hypnose-douce/",
+      "short_description": "Лаванда. Ваниль. Сандал."
+    },
+    {
+      "name": "Influencer Инфлюенсер",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-influencer/",
+      "short_description": "Бергамот. Жасмин. Сандал."
+    },
+    {
+      "name": "Irish Cream Ирландский крем",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-irish-cream/",
+      "short_description": "Виски. Сливки. Ваниль."
+    },
+    {
+      "name": "Kiwi Sorbet",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 1500,
+      "url": "https://chilini.ru/product/edgardio-chilini-kiwi-sorbet/",
+      "short_description": "Бергамот. Киви. Ваниль."
+    },
+    {
+      "name": "Lambrusco Ламбруско",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-lambrusco/",
+      "short_description": "Виноград. Шампанское. Мускус."
+    },
+    {
+      "name": "Languor In Passions Томление в страстях",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-languor-in-passions/",
+      "short_description": "Табак. Ром. Вишня."
+    },
+    {
+      "name": "Lemon Sorbet Лимонный сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-lemon-sorbet/",
+      "short_description": "Бергамот. Лимон. Лимонное дерево."
+    },
+    {
+      "name": "Lime vs Coco Лайм борется с кокосом",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-lime-vs-coco/",
+      "short_description": "Лайм. Кокос. Ром."
+    },
+    {
+      "name": "Linden Ice Tea Липовый айс ти",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-linden-ice-tea/",
+      "short_description": "Юзу. Цветы липы. Ветивер."
+    },
+    {
+      "name": "Look But Don’t Touch Смотри, но не трогай",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-look-but-dont-touch/",
+      "short_description": "Грейпфрут. Роза. Белый мускус."
+    },
+    {
+      "name": "Luxury and Nostalgia Роскошь и тоска",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-luxury-and-nostalgia/",
+      "short_description": "Зелёный чай. Белый ром. Можжевельник."
+    },
+    {
+      "name": "Macadamia Sorbet Макадамия сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-macadamia-sorbet/",
+      "short_description": "Макадамия. Ваниль. Сандал."
+    },
+    {
+      "name": "Madness Of Blackcurrant Сумасшествие чёрной смородины",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-madness-of-blackcurrant/",
+      "short_description": "Почки. Кожура. Сок."
+    },
+    {
+      "name": "Magisterium Магистериум",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-magisterium/",
+      "short_description": "Специи. Мёд. Дерево."
+    },
+    {
+      "name": "Mango Sorbet Манго сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-mango-sorbet/",
+      "short_description": "Манго. Персик. Опопонакс."
+    },
+    {
+      "name": "Mangosteen Мангостин",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-mangosteen/",
+      "short_description": "Мангустин. Личи. Роза."
+    },
+    {
+      "name": "Miami Beach Майами-Бич",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-miami-beach/",
+      "short_description": "Морской бриз. Цитрусы. Кокос."
+    },
+    {
+      "name": "Milky Way Млечный путь",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-milky-way/",
+      "short_description": "Аккорд молока. Карамель. Отбеленный сандал."
+    },
+    {
+      "name": "Mojito Sorbet Мохито сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-mojito-sorbet/",
+      "short_description": "Лайм. Мята. Кедр."
+    },
+    {
+      "name": "Mon fils a moi Мой сын только для меня!",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-mon-fils-a-moi/",
+      "short_description": "Сгущёнка. Ваниль. Сандал."
+    },
+    {
+      "name": "Moscow Time Московское время",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-moscow-time/",
+      "short_description": "Бергамот. Жасмин. Сандал."
+    },
+    {
+      "name": "No Strength Нет сил",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-no-strength/",
+      "short_description": "Табак. Чай. Османтус."
+    },
+    {
+      "name": "Orange Sorbet Апельсиновый сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-orange-sorbet/",
+      "short_description": "Апельсин. Грейпфрут. Лаванда."
+    },
+    {
+      "name": "Passion Fruit Sorbet Маракуйя сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-passion-fruit-sorbet/",
+      "short_description": "Маракуйя. Лайм. Кардамон."
+    },
+    {
+      "name": "Peach Sorbet",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 1500,
+      "url": "https://chilini.ru/product/edgardio-chilini-peach-sorbet/",
+      "short_description": "Персик. Абрикос. Ваниль."
+    },
+    {
+      "name": "Pear Sorbet Грушевый сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-pear-sorbet/",
+      "short_description": "Груша. Мимоза. Ваниль."
+    },
+    {
+      "name": "Pineapple Sorbet Ананасовый сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-pineapple-sorbet/",
+      "short_description": "Лайм. Ананас. Розмарин."
+    },
+    {
+      "name": "Pomegranate Sorbet Гранатовый сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-pomegranate-sorbet/",
+      "short_description": "Клюква. Гранат. Кедр."
+    },
+    {
+      "name": "Poseidon Посейдон",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-poseidon/",
+      "short_description": "Ламинария. Морской бриз. Можжевельник."
+    },
+    {
+      "name": "Rhubarb Jealous Ревнивый ревень",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-rhubarb-jealous/",
+      "short_description": "Ревень. Зелёный чай. Дубовый мох."
+    },
+    {
+      "name": "Rose Tea Jam Варенье из розовых лепестков",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-rose-tea-jam/",
+      "short_description": "Карамель. Чайная роза. Мускус."
+    },
+    {
+      "name": "Sapore di baci Вкус поцелуя",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-sapore-di-baci/",
+      "short_description": "Ваниль. Карамель. Сандал."
+    },
+    {
+      "name": "Saw Пила",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-saw/",
+      "short_description": "Плющ. Лайм. Фрезия."
+    },
+    {
+      "name": "Seaward Angel Ангел, смотрящий в море",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-seaward-angel/",
+      "short_description": "Гальбанум. Малина. Полынь."
+    },
+    {
+      "name": "Senses Чувства",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-senses/",
+      "short_description": "Персик. Тубероза. Ваниль."
+    },
+    {
+      "name": "Skin Scent Baby Запах кожи младенца",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-skin-scent-baby/",
+      "short_description": "Мандарин. Сгущённое молоко. Печенье."
+    },
+    {
+      "name": "Skin Scent Man Запах кожи мужчины",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-skin-scent-man/",
+      "short_description": "Бергамот. Эстрагон. Табак."
+    },
+    {
+      "name": "Skin Scent Woman Запах женской кожи",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-skin-scent-woman/",
+      "short_description": "Бергамот. Гальбанум. Роза."
+    },
+    {
+      "name": "Soul Power Сила духа",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-soul-power/",
+      "short_description": "Зелёный чай. Чёрная смородина. Кожа."
+    },
+    {
+      "name": "Strawberry Ecstasy Клубничный экстаз",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-strawberry-ecstasy/",
+      "short_description": "Гальбанум. Клубника. Османтус."
+    },
+    {
+      "name": "Sublime Lavender Возвышенная лаванда",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-sublime-lavender/",
+      "short_description": "Мандарин. Лаванда. Сандал."
+    },
+    {
+      "name": "Tangerine Sorbet Мандариновый сорбет",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-tangerine-sorbet/",
+      "short_description": "Мандарин. Клементин. Нероли."
+    },
+    {
+      "name": "Theme Cedre Тема Кедр",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 1500,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-cedre/",
+      "short_description": "Кедр. Имбирь. Лайм."
+    },
+    {
+      "name": "Theme Freesia Тема Фрезия",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-freesia/",
+      "short_description": "Гальбанум. Нектарин. Фрезия."
+    },
+    {
+      "name": "Theme Gardenia Тема Гардения",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-gardenia/",
+      "short_description": "Апельсин. Гардения. Фрезия."
+    },
+    {
+      "name": "Theme Magnolia Тема Магнолия",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/theme-magnolia-edgardio-chilini/",
+      "short_description": "Грейпфрут. Яблоко. Магнолия."
+    },
+    {
+      "name": "Theme Mimosa Тема Мимоза",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-mimosa/",
+      "short_description": "Мандарин. Слива. Мимоза."
+    },
+    {
+      "name": "Theme Muguet Тема Ландыш",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-muguet/",
+      "short_description": "Зелёное яблоко. Колокольчик. Ландыш."
+    },
+    {
+      "name": "Theme Patchouli Тема Пачули",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-patchouli/",
+      "short_description": "Лимон. Шафран. Пачули."
+    },
+    {
+      "name": "Theme Rose Тема Роза",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-rose/",
+      "short_description": "Огурец. Лайм. Роза."
+    },
+    {
+      "name": "Theme Tabac Тема Табак",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-tabac/",
+      "short_description": "Кофе. Корица. Табак."
+    },
+    {
+      "name": "Theme Tomato Тема Томат",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-tomato/",
+      "short_description": "Бергамот. Лист томата. Сельдерей."
+    },
+    {
+      "name": "Theme Tulip Тема Тюльпан",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-tulip/",
+      "short_description": "Тюльпан. Мимоза. Жасмин."
+    },
+    {
+      "name": "Theme Ylang Ylang Тема Иланг Иланг",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-theme-ylang-ylang/",
+      "short_description": "Имбирь. Иланг-иланг. Кедр."
+    },
+    {
+      "name": "Transsilvania Трансильвания",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-transsilvania/",
+      "short_description": "Розмарин. Ананас. Пряности."
+    },
+    {
+      "name": "Trixie Трикси",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-trixie/",
+      "short_description": "Мята. Шампанское. Личи."
+    },
+    {
+      "name": "Universe Вселенная",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-universe/",
+      "short_description": "Малина. Малиновый ликёр. Ром."
+    },
+    {
+      "name": "Vahine no te tiare Женщина с цветком",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-vahine-no-te-tiare/",
+      "short_description": "Ежевика. Тиаре. Гардения."
+    },
+    {
+      "name": "Votre Nuit Ночь твоя",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-votre-nuit/",
+      "short_description": "Ром. Малина. Шафран."
+    },
+    {
+      "name": "Youth Elixir Эликсир молодости",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-youth-elixir/",
+      "short_description": "Помело. Лайм. Флердоранж."
+    },
+    {
+      "name": "Yuzu Sorbet",
+      "collection": "Olfactorium",
+      "type": "fragrance",
+      "available_formats": "10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 1500,
+      "url": "https://chilini.ru/product/edgardio-chilini-yuzu-sorbet/",
+      "short_description": "Юдзу. Вербена. Кедр."
+    },
+    {
+      "name": "50 Shades Of You 50 оттенков тебя",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-50-shades-of-you/",
+      "short_description": "Вишнёвая косточка. Эстрагон. Коричневый сахар."
+    },
+    {
+      "name": "Adequate Адекват",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-adequate/",
+      "short_description": "Лаванда. Ладан. Кожа."
+    },
+    {
+      "name": "Amber Rouge Красная амбра",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-amber-rouge/",
+      "short_description": "Амбретта. Ваниль. Роза."
+    },
+    {
+      "name": "Atom Атом",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-atom/",
+      "short_description": "Можжевельник. Iso E Super. Стиракс."
+    },
+    {
+      "name": "Bed of Flowers Кровать в цветах",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-bed-of-flowers/",
+      "short_description": "Кумкват. Пион. Гардения."
+    },
+    {
+      "name": "Boudoir blanc Белый будуар",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-boudoir-blanc/",
+      "short_description": "Красное яблоко. Белый пион. Белый мускус."
+    },
+    {
+      "name": "Boudoir noir Чёрный будуар",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-boudoir-noir/",
+      "short_description": "Чёрная смородина. Тубероза. Мёд."
+    },
+    {
+      "name": "Cafeier Кофейное дерево",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-cafeier/",
+      "short_description": "Кардамон. Кофе. Бобы тонка."
+    },
+    {
+      "name": "Debauch Разврат",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-debauch/",
+      "short_description": "Альдегиды. Гальбанум. Кожа."
+    },
+    {
+      "name": "El secreto de sus ojos Тайна в его глазах",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-el-secreto-de-sus-ojos/",
+      "short_description": "Миндаль. Фундук. Шоколад."
+    },
+    {
+      "name": "Frida Фрида",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-frida/",
+      "short_description": "Металл. Свет. Цитрусы."
+    },
+    {
+      "name": "Good Morning Доброе утро",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-good-morning/",
+      "short_description": "Мандарин. Бергамот. Мята."
+    },
+    {
+      "name": "Head In The Clouds Голова в облаках",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-head-in-the-clouds/",
+      "short_description": "Мандарин. Плющ. Белая лилия."
+    },
+    {
+      "name": "Kenya Кения",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-kenya/",
+      "short_description": "Корица. Гвоздика. Ладан."
+    },
+    {
+      "name": "Le bois de Boulogne Булонский лес",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-le-bois-de-boulogne/",
+      "short_description": "Плющ. Дубовый мох. Сандал."
+    },
+    {
+      "name": "Mandragora Мандрагора",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-mandragora/",
+      "short_description": "Мандрагора. Мандарин. Дурман."
+    },
+    {
+      "name": "Masculism Маскулизм",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-masculism/",
+      "short_description": "Дерево. Специи. Дубовый мох."
+    },
+    {
+      "name": "Mexican Vanilla Мексиканская ваниль",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-mexican-vanilla/",
+      "short_description": "Ваниль. Фундук. [Пряный аккорд]."
+    },
+    {
+      "name": "No Faith In Love Нет веры в любовь",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-no-faith-in-love/",
+      "short_description": "Жасмин. Кожа. Мускус."
+    },
+    {
+      "name": "Silver Olibanum Серебряный ладан",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-silver-olibanum/",
+      "short_description": "Серебряный ладан. Чёрный тмин. Уд."
+    },
+    {
+      "name": "Soldier Russian Tales Солдат. Русские сказки",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-soldier-russian-tales/",
+      "short_description": "Нефть. Яблоко. Можжевельник."
+    },
+    {
+      "name": "Source Code Исходный код",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-source-code/",
+      "short_description": "Клюква. Какао. Ладан."
+    },
+    {
+      "name": "Tar cuir de Russie Дегтярная русская кожа",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-tar-cuir-de-russie/",
+      "short_description": "Бергамот. Нероли. Берёзовый дёготь."
+    },
+    {
+      "name": "The Great Gatsby Великий Гэтсби",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-the-great-gatsby/",
+      "short_description": "Цветок табака. Ирис. Тубероза."
+    },
+    {
+      "name": "Vicky Cristina Barcelona Вики Кристина Барселона",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-vicky-cristina-barcelona/",
+      "short_description": "Ментол. Лайм. Маракуйя."
+    },
+    {
+      "name": "White Porcelain Белый фарфор",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-white-porcelain/",
+      "short_description": "Гальбанум. Лайм. Ирис."
+    },
+    {
+      "name": "Witch Ведьма",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-witch/",
+      "short_description": "Шалфей. Карамель. Пачули."
+    },
+    {
+      "name": "Денежные духи",
+      "collection": "Chilini Private",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-denezhnye-duhi/",
+      "short_description": "Сторона удачи"
+    },
+    {
+      "name": "Alice Алиса",
+      "collection": "Wonderland",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-alice/",
+      "short_description": "Фруктовая корзинка."
+    },
+    {
+      "name": "Cheshire Cat Чеширский кот",
+      "collection": "Wonderland",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-cheshire-cat/",
+      "short_description": "Амбретта. Белый мускус. Телесный мускус."
+    },
+    {
+      "name": "Mad Hatter Безумный шляпник",
+      "collection": "Wonderland",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-mad-hatter/",
+      "short_description": "Удовое дерево. Ладан. Мускус."
+    },
+    {
+      "name": "Red Queen Красная королева",
+      "collection": "Wonderland",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-red-queen/",
+      "short_description": "Клубника. Роза. Мускус."
+    },
+    {
+      "name": "White Queen Белая королева",
+      "collection": "Wonderland",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-white-queen/",
+      "short_description": "Абрикос. Османтус. Белый мускус."
+    },
+    {
+      "name": "White Rabbit Белый кролик",
+      "collection": "Wonderland",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-white-rabbit/",
+      "short_description": "Iso E Super. Белый кедр. Амбра."
+    },
+    {
+      "name": "Luxuriance Изобилие",
+      "collection": "Chilini Special",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-luxuriance/",
+      "short_description": "Аромат изобилия"
+    },
+    {
+      "name": "Pursuit Стремление",
+      "collection": "Chilini Special",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 10 мл; 30 мл; 50 мл; 100 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-pursuit/",
+      "short_description": "Бергамот. Жасмин. Сандал."
+    },
+    {
+      "name": "Raspberry Clouds Малиновые облака",
+      "collection": "Chilini Clouds",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл; 50 мл",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/raspberry-clouds-edgardio-chilini-dymka/",
+      "short_description": "Дымка для волос и тела с моно-ароматом малины: сочная ягода в лёгком прохладном облаке."
+    },
+    {
+      "name": "Bunch Of Grapes",
+      "collection": "Home Fragrances",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-bunch-of-grapes-home-fragrance/",
+      "short_description": "Интерьерный аромат для дома Bunch Of Grapes («Гроздь винограда») от Edgardio Chilini. Густой аромат свежевыжатого сока спелого тёмного винограда Изабелла, согретого летним солнцем."
+    },
+    {
+      "name": "Rose Petals",
+      "collection": "Home Fragrances",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-rose-petals-home-fragrance/",
+      "short_description": "Интерьерный аромат для дома Rose Petals («Розовые лепестки») от Edgardio Chilini. Живое благоухание цветущей плантации садовых и дамасских роз в утренней росе."
+    },
+    {
+      "name": "Strawberry Fields",
+      "collection": "Home Fragrances",
+      "type": "fragrance",
+      "available_formats": "пробник 3 мл",
+      "price_rub_from": 450,
+      "url": "https://chilini.ru/product/edgardio-chilini-strawberry-fields-home-fragrance/",
+      "short_description": "Земляника. Клубника."
+    }
+  ],
+  "discovery_sets": [
+    {
+      "name": "Набор Olfactorium 3×10 мл на выбор",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "3×10 мл",
+      "price_rub_from": 4000,
+      "url": "https://chilini.ru/product/edgardio-chilini-nabor-aromatov-olfactorium-3x10ml/",
+      "short_description": "Персональный дорожный набор Olfactorium Travel Box от Edgardio Chilini: 3 тревел-флакона по 10 мл с ароматами коллекции Olfactorium на Ваш выбор, бережно наполненных и подписанных вручную."
+    },
+    {
+      "name": "Набор Chilini Private 3×10 мл на выбор",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "3×10 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 9000,
+      "url": "https://chilini.ru/product/edgardio-chilini-nabor-aromatov-chilini-private-3x10ml/",
+      "short_description": "Персональный дорожный набор Chilini Private Travel Box от Edgardio Chilini: 3 тревел-флакона по 10 мл (парфюмерная вода или духи) с избранными ароматами приватной коллекции на Ваш выбор."
+    },
+    {
+      "name": "Подарочный набор пробников нишевой парфюмерии",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/nabor-10-probnikov/",
+      "short_description": "Соберите набор сами: 10 пробников по 3 мл, один аромат можно взять дважды. Внутри оригинальные авторские ароматы бренда. Набор приходит в фирменной подарочной упаковке. Стоимость набора, 4500 ₽, вернём скидкой на флакон…"
+    },
+    {
+      "name": "Набор Wonderland 6×10 мл на выбор",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "6×10 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 6000,
+      "url": "https://chilini.ru/product/edgardio-chilini-wonderland-set-6x10ml/",
+      "short_description": "Коллекционный сет Wonderland Set от Edgardio Chilini (6 тревел-флаконов по 10 мл на выбор, парфюмерная вода или духи): Alice, Cheshire Cat, Mad Hatter, Red Queen, White Queen и White Rabbit по мотивам «Алисы в Стране…"
+    },
+    {
+      "name": "Набор Wonderland 3×10 мл на выбор",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "3×10 мл; Духи / Парфюмерная вода",
+      "price_rub_from": 3000,
+      "url": "https://chilini.ru/product/edgardio-chilini-wonderland-set-3x10ml/",
+      "short_description": "Коллекционный сет Wonderland Set от Edgardio Chilini (3 тревел-флакона по 10 мл на выбор, парфюмерная вода или духи): яркие парфюмерные образы коллекции Wonderland по мотивам «Алисы в Стране чудес»."
+    },
+    {
+      "name": "«Соблазн велик» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-soblazn-velik-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Соблазн велик» от Edgardio Chilini: 10 пробников по 3 мл притягательных вечерних, амбровых и удовых композиций (включая Skin Scent Man, Amber Rouge, Mad Hatter)."
+    },
+    {
+      "name": "«Рекомендации» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-rekomendaczii-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Рекомендации» от Edgardio Chilini: 10 пробников по 3 мл камерных нишевых сокровищ дома (включая Silver Olibanum, Lambrusco, Poseidon, Cinnamon Cocktail)."
+    },
+    {
+      "name": "«Подруги оценят» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-podrugi-oczenyat-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Подруги оценят» от Edgardio Chilini: 10 пробников по 3 мл утончённых цветочных, медовых и фруктовых композиций (включая Hypnose Douce, Casta Diva, Amber Rouge)."
+    },
+    {
+      "name": "«Остатки сладки» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-ostatki-sladki-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Остатки сладки» от Edgardio Chilini: 10 пробников по 3 мл редких лимитированных и уходящих композиций дома (включая Good Morning, Debauch, Saw)."
+    },
+    {
+      "name": "«Новые ароматы» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-novye-aromaty-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Новые ароматы» от Edgardio Chilini: 10 пробников по 3 мл свежих премьер и авторских сорбетов дома (включая Bergamot Sorbet, Mango Sorbet, Frida)."
+    },
+    {
+      "name": "«Не для всех» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-ne-dlya-vseh-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Не для всех» от Edgardio Chilini: 10 пробников по 3 мл смелых смолистых, кожаных и пряных композиций для искушённых ценителей (Le Bois de Boulogne, Saw, Debauch)."
+    },
+    {
+      "name": "«Лидеры продаж» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-lidery-prodazh-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Лидеры продаж» от Edgardio Chilini: 10 пробников по 3 мл самых востребованных хитов дома (включая «Денежные духи», Boudoir Noir, Ego Baby, Youth Elixir)."
+    },
+    {
+      "name": "«Лето» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-leto-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Лето» от Edgardio Chilini: 10 пробников по 3 мл солнечных цитрусовых, морских и тропических композиций (включая Vicky Cristina Barcelona, Poseidon, Lime vs Coco)."
+    },
+    {
+      "name": "«Вкусные ароматы» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-vkusnye-aromaty-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Вкусные ароматы» от Edgardio Chilini: 10 пробников по 3 мл аппетитных гурманских, ягодных и десертных композиций (включая Strawberry Ecstasy, Ego Baby, Universe)."
+    },
+    {
+      "name": "«Афродизиак на мужской коже» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-afrodiziak-na-muzhskoj-kozhe-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Афродизиак на мужской коже» от Edgardio Chilini: 10 пробников по 3 мл харизматичных древесных, пряных и мускусных ароматов (включая Skin Scent Man, Poseidon, Masculism)."
+    },
+    {
+      "name": "«Афродизиак на женской коже» набор ароматов 10×3 мл",
+      "collection": "Наборы сэмплов и тревел флаконов",
+      "type": "discovery_set",
+      "available_formats": "10×3 мл",
+      "price_rub_from": 4500,
+      "url": "https://chilini.ru/product/edgardio-chilini-afrodiziak-na-zhenskoj-kozhe-nabor-aromatov-10h3ml/",
+      "short_description": "Тематический дегустационный сет «Афродизиак на женской коже» от Edgardio Chilini: 10 пробников по 3 мл чувственных композиций (включая Skin Scent Woman, Senses, Universe), созданных для яркого шлейфа и комплиментов."
+    }
+  ],
+  "excluded": {
+    "swissgetal_cosmetics": 34,
+    "single_3ml_samples_merged_into_fragrance_rows": 117,
+    "crystal_vessels_with_choice_of_fragrance": [
+      {
+        "name": "Фляга Straw с ароматом Edgardio Chilini",
+        "url": "https://chilini.ru/product/flyaga-straw-s-aromatom-edgardio-chilini/"
+      },
+      {
+        "name": "Декантер Highland от Nachtmann c ароматом Edgardio Chilini",
+        "url": "https://chilini.ru/product/dekanter-highland-ot-nachtmann-c-aromatom-edgardio-chilini/"
+      },
+      {
+        "name": "Декантер Golfer от George Pragnell c ароматом Edgardio Chilini",
+        "url": "https://chilini.ru/product/dekanter-golfer-ot-george-pragnell-c-aromatom-edgardio-chilini/"
+      },
+      {
+        "name": "Графин Amber Crystal с ароматом Edgardio Chilini",
+        "url": "https://chilini.ru/product/grafin-amber-crystal-s-aromatom-edgardio-chilini/"
+      }
+    ]
+  }
+}
