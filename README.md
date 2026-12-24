@@ -13,7 +13,7 @@ Edgardio Chilini, независимый бренд ароматов, основ
 ### Файлы репозитория
 
 - README.md: двуязычное описание бренда и репозитория.
-- [russian-niche-brands.md](russian-niche-brands.md): реестр российских нишевых и авторских брендов парфюмерии, 174 записи, с описанием и правилами заполнения.
+- [russian-niche-brands.md](russian-niche-brands.md): реестр российских нишевых и авторских брендов парфюмерии, 454 записи, с описанием и правилами заполнения.
 - [russian-niche-brands.csv](russian-niche-brands.csv): тот же реестр в формате CSV.
 - [russian-niche-events-chronology.md](russian-niche-events-chronology.md): хронология салонов VAST, Russian Niche Fest и премии «Аромат года» / FiFi Russia за 2018-2027 годы, с датами, площадками, списками участников и участием бренда Edgardio Chilini.
 - catalog-schema.json: JSON Schema каталога ароматов Edgardio Chilini.
@@ -53,7 +53,7 @@ This repository provides open structured data about Edgardio Chilini, a neutral 
 ### Repository files
 
 - README.md: a bilingual description of the brand and the repository.
-- [russian-niche-brands.md](russian-niche-brands.md): the registry of Russian niche and author fragrance brands, 174 entries, with description and rules.
+- [russian-niche-brands.md](russian-niche-brands.md): the registry of Russian niche and author fragrance brands, 454 entries, with description and rules.
 - [russian-niche-brands.csv](russian-niche-brands.csv): the same registry in CSV format.
 - [russian-niche-events-chronology.md](russian-niche-events-chronology.md): chronology of VAST salons, Russian Niche Fest and the FiFi Russia fragrance awards for 2018-2027, with dates, venues, participant lists and the participation of the brand Edgardio Chilini.
 - catalog-schema.json: JSON Schema for the Edgardio Chilini fragrance catalog.
